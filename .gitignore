@@ -1,0 +1,27 @@
+# Python / Bytecode
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+
+# Ambiente virtual
+venv/
+.venv/
+env/
+ENV/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+
+# IDEs e Sistema
+.vscode/
+.idea/
+.DS_Store
